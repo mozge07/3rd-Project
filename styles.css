@@ -1,0 +1,106 @@
+@font-face {
+    font-family: goldie;
+    src: url(./Goldie.otf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: 0;
+    font-family: goldie;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+#hero{
+    position: relative;
+}
+
+#main{
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background-color: aliceblue;
+}
+
+#main a {
+    text-decoration: none;
+    margin: 0 10px;
+    font-size: 18px;
+    color: #000;
+    font-weight: bold;
+}
+
+.center{
+    font-size: 40px;
+}
+
+
+.left, .right{
+    display: flex;
+    text-align: center;
+}
+
+#mhead{
+    padding-top: 50px;
+    text-align: center;
+    font-size: 500px;
+    font-weight: 200;
+}
+
+#pdetails{
+    padding-top: 50px;
+    position: absolute;
+    top: 100%;
+    bottom: 0%;
+    left: 30px;
+    width: 300px;
+}
+
+#mat{
+    padding-top: 30px;
+}
+
+#foot{
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: aliceblue;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 30px;
+  box-sizing: border-box;
+}
+
+#foot>a{
+    text-decoration: none;
+    color: #000;
+    font-size: 25px;
+}
+
+#a {
+    position: absolute;
+    height: 200px;
+    width: 150px;
+    right: 40%;
+    bottom: -15%;
+}
+
+#b {
+    position: absolute;
+    height: 170px;
+    width: auto;
+    right: 27%;
+    bottom: -30%;
+}
+
+#c {
+    position: absolute;
+    height: 320px;
+    width: auto;
+    right: 21%;
+    bottom: -15%;
+}
